@@ -1,7 +1,7 @@
 # Hello!
 
 # Blog
-http://bszydxh.top
+http://xytong.top
 
 # Projects
 ## 智能灯带-aurora
